@@ -2,7 +2,7 @@
 * danmuji는 다수의 텍스트 파일과 래스터 파일을 배치 프로세스로 처리하기 위한 다양한 도구를 포함하고 있다.
 * danmuji는 많은 양의 자료를 처리하는 과학기술 분야에서 든든한 지원자, 동반자가 될 것이다. 
 
-    ![](https://github.com/softsnack/danmuji/blob/master/Wiki/MainGUI.JPG)
+    ![](https://github.com/softsnack/danmuji/blob/main/Wiki/MainGUI.JPG)
 
 * The main features of the danmuji are below
 
@@ -59,11 +59,11 @@ danmuji는 소프트웨어 설치 과정을 필요로 하지 않고, 단지 dll,
 1. https://github.com/softsnack/danmuji/tree/master/DownloadStableVersion 에서 danmuji.zip (danmuji.exe, danmuji.exe.config), gdal.zip 파일을 다운로드 한다. 
 2. Windows 10 이상의 OS에서는 웹에서 다운로드한 실행파일(exe, dll, zip 등)의 차단을 해제해야 한다. 다운로드한 danmuji.zip, gdal.zip 파일을 선택한 후 마우스를 우클릭하여, 아래의 그림과 같이 [차단해제]를 선택하고 [확인] 버튼을 클릭한다.
 
-    ![](https://github.com/softsnack/danmuji/blob/master/Wiki/unblock.png)
+    ![](https://github.com/softsnack/danmuji/blob/main/Wiki/unblock.png)
 
 3. dll, exe, gdal 폴더는 같은 폴더에 위치해야 한다. danmuji.zip과 gdal.zip은 압축을 풀어서 사용한다. 예를 들어, ‘D:\danmujiTool’ 폴더에 파일을 배치할 경우는 아래 그림과 같다.
 
-    ![](https://github.com/softsnack/danmuji/blob/master/Wiki/FileLocation.png)
+    ![](https://github.com/softsnack/danmuji/blob/main/Wiki/FileLocation.png)
  
 ## danmuji 실행
 danmuji.exe를 실행한다.
