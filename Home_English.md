@@ -2,7 +2,7 @@
 * The danmuji includes various tools for processing multiple text files and raster files into a batch process.
 * danmuji will be a strong applicant and companion in the science and technology field handling a large amount of data.
 
-    ![](https://github.com/softsnack/danmuji/blob/master/Wiki/MainGUI.JPG)
+    ![](https://github.com/softsnack/danmuji/blob/main/Wiki/MainGUI.JPG)
 
 * The main features of the danmuji are below
 
