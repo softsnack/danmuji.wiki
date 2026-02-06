@@ -61,7 +61,7 @@ danmuji는 소프트웨어 설치 과정을 필요로 하지 않고, 단지 dll,
 
     ![](https://github.com/softsnack/danmuji/blob/main/Wiki/unblock.png)
 
-3. dll, exe, gdal 폴더는 같은 폴더에 위치해야 한다. danmuji.zip과 gdal.zip은 압축을 풀어서 사용한다. 예를 들어, ‘D:\danmujiTool’ 폴더에 파일을 배치할 경우는 아래 그림과 같다.
+3. dll, exe, gdal 폴더는 같은 폴더에 위치해야 한다. danmuji.zip과 gdal.zip은 압축을 풀어서 사용한다. 예를 들어, ‘D:\danmuji_Tool’ 폴더에 파일을 배치할 경우는 아래 그림과 같다.
 
     ![](https://github.com/softsnack/danmuji/blob/main/Wiki/FileLocation.png)
  
